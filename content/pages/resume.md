@@ -32,7 +32,7 @@ _2010_ | Bachelor of Science in Electrical and Computer Engineering
 
 |                          |                                                                         |
 | ------------------------ | ----------------------------------------------------------------------- |
-| _AI_                     | OpenCode, Copilot, Windsurf, MCP                                        |
+| _AI_                     | OpenCode, ChatGPT, Copilot, Windsurf, MCP, Skills                                        |
 | _Version Control_        | GitHub, Bitbucket, GitLab                                               |
 | _Continuous Integration_ | GitHub Actions, Bitbucket Pipelines, Travis CI, Jenkins                 |
 | _Cloud_                  | Amazon Web Services, Cloudflare, Google Cloud Platform, Microsoft Azure |
@@ -48,16 +48,44 @@ _2010_ | Bachelor of Science in Electrical and Computer Engineering
 **Cloudflare | Senior Frontend Engineer**  
 _May 2025 - Present_
 
+_Redliner_
+
+- Legal tool for reviewing and marking up documents
+- UI to review and accept or reject the AI suggestions
+- Exported as Word documents with XML metadata
+- Built with Workers, R2, and Workers AI
+
+_Warden_
+
+- Authorization platform for internal applications
+- Based on Cloudflare Access authentication
+- Configurable principals, capabilities, resources, and dimensions
+- Built with Workers, D1, Hono, and React Router
+- Used by 3 teams
+
+_Zoom Info MCP_
+
+- Built MCP server for Zoom Info
+- Tools for searching and enriching companies and contacts
+- Preserved authorization with per user Durable Objects
+
+[_Domain Transfer Redesign_][domain-transfer]
+
+- Redesigned domain transfer page with [Kumo][kumo]
+- Built customer journey dashboard to prove effectiveness
+- Improved domian transfer success rate by 25%
+- Reduced domain transfer support tickets by 25%
+
 _Agent Package Manager_
 
 - Built a package manager for distributing AI agents, skills, and commands
 - Architected a monorepo including a UI, CLI, and MCP server
 - Developed with Cloudflare Workers, React Router, and D1
-- Used by 8 teams with over 170 packages
+- Used by 8 teams with over 210 packages
 
 _Conductor_
 
-- Designed an AI orchestration agent for dashboard development
+- Designed an AI orchestration agent for software development lifecycle
 - Leverages specialized subagents for planning, development, review, publishing, testing, and learning
 - Built human in the loop approval gates
 - Automates git operations Jira tickets, and pull requests
@@ -69,6 +97,7 @@ _Authorization Errors_
 - Led a team of 3 engineers and collaborated with access management team
 - Created authorization aware React hooks and components
 - Dramatically improved unauthorized user experience
+- Used by 5 teams
 
 [_Dashboard Navigation_][cloudflare-dashboard]
 
@@ -351,3 +380,5 @@ _04/23/2020_ | [Headless vs Embedded CMS][cms] with James Quick
 [dev-hints]: https://youtube.com/playlist?list=PL8dVGjLA2oMpaTbvoKCaRNBMQzBUIv7N8
 [payment-element]: https://docs.stripe.com/payments/payment-element
 [bluesky]: https://bsky.app/profile/bradgarropy.com
+[kumo]: https://kumo-ui.com
+[domain-transfer]: https://dash.cloudflare.com/?to=/:account/domains/transfers
