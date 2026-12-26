@@ -312,7 +312,7 @@ _04/23/2020_ | [Headless vs Embedded CMS][cms] with James Quick
 - React hook countdown timer.
 - Written in TypeScript.
 - Powers my Twitch starting soon page.
-- Over 101,000 downloads!
+- Over 130,000 downloads!
 
 [🤖 bg codes twitch bot][twitch-bot]
 
@@ -325,7 +325,7 @@ _04/23/2020_ | [Headless vs Embedded CMS][cms] with James Quick
 - Command line tool for managing issue labels across GitHub repositories.
 - Built with JavaScript and Node.js.
 - Integrated into the offical GitHub CLI in [v2.9.0][github-cli].
-- Over 800 downloads!
+- Over 1,100 downloads!
 
 [🃏 business-card][business-card]
 
