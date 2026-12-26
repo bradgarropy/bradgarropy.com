@@ -32,7 +32,7 @@ _2010_ | Bachelor of Science in Electrical and Computer Engineering
 
 |                          |                                                                         |
 | ------------------------ | ----------------------------------------------------------------------- |
-| _AI_                     | OpenCode, ChatGPT, Copilot, Windsurf, MCP, Skills                       |
+| _AI_                     | OpenCode, ChatGPT, Codex, Copilot, Windsurf, MCP, Skills                |
 | _Version Control_        | GitHub, Bitbucket, GitLab                                               |
 | _Continuous Integration_ | GitHub Actions, Bitbucket Pipelines, Travis CI, Jenkins                 |
 | _Cloud_                  | Amazon Web Services, Cloudflare, Google Cloud Platform, Microsoft Azure |
