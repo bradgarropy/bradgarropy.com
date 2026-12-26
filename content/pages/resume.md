@@ -65,7 +65,7 @@ _Warden_
 
 _Zoom Info MCP_
 
-- Built MCP server for Zoom Info
+- Built MCP server for [Zoom Info][zoom-info]
 - Tools for searching and enriching companies and contacts
 - Preserved authorization with per user Durable Objects
 
@@ -90,6 +90,7 @@ _Conductor_
 - Built human in the loop approval gates
 - Automates git operations Jira tickets, and pull requests
 - Improves itself after each run
+- Used by 5 teams
 
 _Authorization Errors_
 
@@ -97,7 +98,6 @@ _Authorization Errors_
 - Led a team of 3 engineers and collaborated with access management team
 - Created authorization aware React hooks and components
 - Dramatically improved unauthorized user experience
-- Used by 5 teams
 
 [_Dashboard Navigation_][cloudflare-dashboard]
 
@@ -392,3 +392,4 @@ _04/23/2020_ | [Headless vs Embedded CMS][cms] with James Quick
 [bluesky]: https://bsky.app/profile/bradgarropy.com
 [kumo]: https://kumo-ui.com
 [domain-transfer]: https://dash.cloudflare.com/?to=/:account/domains/transfers
+[zoom-info]: https://www.zoominfo.com
