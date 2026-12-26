@@ -248,6 +248,16 @@ _Topic Status_
 - Built with vanilla JavaScript and Bulma CSS
 - Completely searchable, with links to each commit and button to contact the author
 
+<!-- **Dell | Chassis Management Controller Firmware Engineer**  
+_July 2010 - February 2014_
+
+_CMC / Force 10 Switch Interface_
+
+-   XML based interface enabling communication between Dell CMC and Force 10 switches.
+-   Co-author of the XML interface spec in collaboration with the Force 10 engineering team.
+-   Implemented the CMC side of the interface.
+-   Developed a test executable to run interface commands. -->
+
 ## YouTube
 
 - Over 170 videos and 1,600 subscribers on [YouTube][youtube]
