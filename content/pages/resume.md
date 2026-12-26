@@ -20,19 +20,19 @@ _2010_ | Bachelor of Science in Electrical and Computer Engineering
 
 ### Software
 
-|             |                                                                                     |
-| ----------- | ----------------------------------------------------------------------------------- |
-| _Languages_ | TypeScript, JavaScript, HTML, CSS, Bash, Markdown, YAML, TOML                       |
-| _Runtimes_  | Node, Deno, Bun                                                                     |
-| _Frontend_  | React, Remix, Next, Svelte, SvelteKit, Astro, Gatsby, Redux, Vite, esbuild, Webpack |
-| _Backend_   | Serverless, Webhooks, REST, GraphQL, Express, Fastify, Prisma                       |
-| _Testing_   | Vitest, Playwright, Jest, Cypress, Mock Service Worker, Storybook                   |
+|             |                                                                                                   |
+| ----------- | ------------------------------------------------------------------------------------------------- |
+| _Languages_ | TypeScript, JavaScript, HTML, CSS, Bash, Markdown, YAML, TOML                                     |
+| _Runtimes_  | Node, Deno, Bun                                                                                   |
+| _Frontend_  | React, React Router, Remix, Next, Svelte, SvelteKit, Astro, Gatsby, Redux, Vite, esbuild, Webpack |
+| _Backend_   | Serverless, Webhooks, REST, GraphQL, Hono, Express, Fastify, Prisma                               |
+| _Testing_   | Vitest, Playwright, Jest, Cypress, Mock Service Worker, Storybook                                 |
 
 ### Tools
 
 |                          |                                                                         |
 | ------------------------ | ----------------------------------------------------------------------- |
-| _AI_                     | OpenCode, Copilot, Windsurf, MCP                                        |
+| _AI_                     | OpenCode, ChatGPT, Codex, Copilot, Windsurf, MCP, Skills                |
 | _Version Control_        | GitHub, Bitbucket, GitLab                                               |
 | _Continuous Integration_ | GitHub Actions, Bitbucket Pipelines, Travis CI, Jenkins                 |
 | _Cloud_                  | Amazon Web Services, Cloudflare, Google Cloud Platform, Microsoft Azure |
@@ -48,16 +48,44 @@ _2010_ | Bachelor of Science in Electrical and Computer Engineering
 **Cloudflare | Senior Frontend Engineer**  
 _May 2025 - Present_
 
+_Redliner_
+
+- Legal tool for reviewing and marking up documents
+- UI to review and accept or reject the AI suggestions
+- Exported as Word documents with XML metadata
+- Built with Workers, R2, and Workers AI
+
+_Warden_
+
+- Authorization platform for internal applications
+- Based on Cloudflare Access authentication
+- Configurable principals, capabilities, resources, and dimensions
+- Built with Workers, D1, Hono, and React Router
+- Used by 3 teams
+
+_Zoom Info MCP_
+
+- Built MCP server for Zoom Info
+- Tools for searching and enriching companies and contacts
+- Preserved authorization with per user Durable Objects
+
+[_Domain Transfer Redesign_][domain-transfer]
+
+- Redesigned domain transfer page with [Kumo][kumo]
+- Built customer journey dashboard to prove effectiveness
+- Improved domain transfer success rate by 25%
+- Reduced domain transfer support tickets by 25%
+
 _Agent Package Manager_
 
 - Built a package manager for distributing AI agents, skills, and commands
 - Architected a monorepo including a UI, CLI, and MCP server
 - Developed with Cloudflare Workers, React Router, and D1
-- Used by 8 teams with over 170 packages
+- Used by 8 teams with over 210 packages
 
 _Conductor_
 
-- Designed an AI orchestration agent for dashboard development
+- Designed an AI orchestration agent for software development lifecycle
 - Leverages specialized subagents for planning, development, review, publishing, testing, and learning
 - Built human in the loop approval gates
 - Automates git operations Jira tickets, and pull requests
@@ -69,6 +97,7 @@ _Authorization Errors_
 - Led a team of 3 engineers and collaborated with access management team
 - Created authorization aware React hooks and components
 - Dramatically improved unauthorized user experience
+- Used by 5 teams
 
 [_Dashboard Navigation_][cloudflare-dashboard]
 
@@ -219,6 +248,16 @@ _Topic Status_
 - Built with vanilla JavaScript and Bulma CSS
 - Completely searchable, with links to each commit and button to contact the author
 
+<!-- **Dell | Chassis Management Controller Firmware Engineer**
+_July 2010 - February 2014_
+
+_CMC / Force 10 Switch Interface_
+
+-   XML based interface enabling communication between Dell CMC and Force 10 switches.
+-   Co-author of the XML interface spec in collaboration with the Force 10 engineering team.
+-   Implemented the CMC side of the interface.
+-   Developed a test executable to run interface commands. -->
+
 ## YouTube
 
 - Over 170 videos and 1,600 subscribers on [YouTube][youtube]
@@ -273,7 +312,7 @@ _04/23/2020_ | [Headless vs Embedded CMS][cms] with James Quick
 - React hook countdown timer.
 - Written in TypeScript.
 - Powers my Twitch starting soon page.
-- Over 101,000 downloads!
+- Over 130,000 downloads!
 
 [🤖 bg codes twitch bot][twitch-bot]
 
@@ -286,7 +325,7 @@ _04/23/2020_ | [Headless vs Embedded CMS][cms] with James Quick
 - Command line tool for managing issue labels across GitHub repositories.
 - Built with JavaScript and Node.js.
 - Integrated into the offical GitHub CLI in [v2.9.0][github-cli].
-- Over 800 downloads!
+- Over 1,100 downloads!
 
 [🃏 business-card][business-card]
 
@@ -351,3 +390,5 @@ _04/23/2020_ | [Headless vs Embedded CMS][cms] with James Quick
 [dev-hints]: https://youtube.com/playlist?list=PL8dVGjLA2oMpaTbvoKCaRNBMQzBUIv7N8
 [payment-element]: https://docs.stripe.com/payments/payment-element
 [bluesky]: https://bsky.app/profile/bradgarropy.com
+[kumo]: https://kumo-ui.com
+[domain-transfer]: https://dash.cloudflare.com/?to=/:account/domains/transfers
